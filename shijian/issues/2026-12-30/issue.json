@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-30",
+  "issue": "001",
+  "title": "知晓AI日报第001期 ｜ 2026.12.30",
+  "quote": {
+    "text": "我们对克制的重视，与对速度的重视一样。",
+    "author": "Koray Kavukcuoglu",
+    "role": "Google 首席 AI 架构师",
+    "url": "https://x.com/koraykv/status/2133964203287609703"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "section": "Agent",
+      "title": "助手查到一半，你可以改口",
+      "summary": "OpenBMB 开放 MiniCPM-o 5.5 权重和部署指南。它调用工具时仍能听、看和说。可试：先让它查周五的车票，中途改成周六，观察旧任务能否及时更新。",
+      "source": "OpenBMB",
+      "date": "2026-12-29",
+      "url": "https://github.com/OpenBMB/MiniCPM-o"
+    },
+    {
+      "rank": 2,
+      "section": "Agent",
+      "title": "OpenAI 展示可逐项修改的动画",
+      "summary": "GPT-Ada 调用专业 3D 工具，人物、灯光和机位可以分别修改。对动画团队，价值在于返工时能保留已经定稿的部分。仍属限量预览。",
+      "source": "OpenAI",
+      "date": "2026-12-23",
+      "url": "https://openai.com/index/animating-worlds"
+    },
+    {
+      "rank": 3,
+      "section": "Agent",
+      "title": "Copilot 可在 JetBrains 里定时开工",
+      "summary": "预览版支持用 cron 定时启动任务，也能中止当前运行。每天重复的代码巡检，有了一个可试的触发入口。",
+      "source": "GitHub",
+      "date": "2026-12-24",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+    },
+    {
+      "rank": 4,
+      "section": "Model",
+      "title": "蚂蚁开放百万上下文的多模态模型",
+      "summary": "Ling-3.3-flash 可同时读图、视频和文字，权重采用 MIT 许可。做长文档检索，可以拿一份年报测它能否找对页码。",
+      "source": "inclusionAI",
+      "date": "2026-12-26",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+    },
+    {
+      "rank": 5,
+      "section": "Model",
+      "title": "MAGI-2 开放音视频生成权重",
+      "summary": "输入参考图、视频或声音，就能生成带立体声的视频。团队想用于商业项目，须先取得书面许可，这会直接影响选型。",
+      "source": "Sand AI",
+      "date": "2026-12-28",
+      "url": "https://huggingface.co/sand-ai/MAGI-2"
+    },
+    {
+      "rank": 6,
+      "section": "Model",
+      "title": "一张 12 GB 显卡也能做内容初筛",
+      "summary": "MOBIUS-1 Flash 可做分类、抽取和判断。团队给出的 INT4 权重占 6.4 GiB，可用自己的样本检验它会漏掉哪些稿件。",
+      "source": "vLLM Semantic Router",
+      "date": "2026-12-28",
+      "url": "https://huggingface.co/vllm-sr/mobius-1-flash"
+    },
+    {
+      "rank": 7,
+      "section": "Infra",
+      "title": "Claude 的欧洲区推理多了两个型号",
+      "summary": "Bedrock 为 Fable 5.2 和 Mythos 5.2 提供欧盟区域内路由；后者限获批机构。有数据驻留要求的团队可据此评估。",
+      "source": "AWS",
+      "date": "2026-12-23",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/"
+    },
+    {
+      "rank": 8,
+      "section": "Infra",
+      "title": "自建 Qwen4 服务，多了硬件选择",
+      "summary": "vLLM 0.36 加入 Qwen4 MoE 对 NVIDIA、AMD 和 Intel XPU 的支持。已有不同加速卡的团队，可以用同一批请求比成本。",
+      "source": "vLLM",
+      "date": "2026-12-25",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0"
+    },
+    {
+      "rank": 9,
+      "section": "Infra",
+      "title": "推荐模型训练，重复 ID 有了更快算法",
+      "summary": "Meta 和 AMD 在两款 AMD 卡上测试，符合条件的反向算子几何平均提速 5.6–6.7 倍。要估算训练收益，先量它占总耗时多少。",
+      "source": "PyTorch",
+      "date": "2026-12-29",
+      "url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/"
+    },
+    {
+      "rank": 10,
+      "section": "Infra",
+      "title": "GitHub 能在提交时拦住更多 AI 凭据",
+      "summary": "启用推送保护后，Anthropic 的 OAuth 凭据默认会被拦截。接入其服务的团队可以检查项目是否已打开这项保护。",
+      "source": "GitHub",
+      "date": "2026-12-26",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"
+    }
+  ],
+  "project": {
+    "name": "Fabric",
+    "repository": "https://github.com/danielmiessler/fabric",
+    "example": "https://github.com/danielmiessler/fabric/blob/main/data/patterns/summarize/system.md",
+    "license": "https://github.com/danielmiessler/fabric/blob/main/LICENSE",
+    "prompt": "请先用一句话概括这篇文章，再列三条关键事实和一条对我工作的启发。事实须能在原文定位，启发单独写。",
+    "prompt_note": "编辑改写；可用同一篇文章与「总结一下」做对照，看哪份摘要需要的追问更少。"
+  },
+  "image_url": "https://myxiaoxiao.tech/shijian/issues/2026-12-30/shijian-9257f7fa3c7816b5.png"
+}
