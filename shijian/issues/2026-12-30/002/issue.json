@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-30",
+  "issue": "002",
+  "title": "知晓AI日报第002期 ｜ 2026.12.30",
+  "edition": "加刊",
+  "quote": {
+    "text": "做软件的一部分，就是解释清楚你做了什么。",
+    "author": "Simon Willison",
+    "role": "Datasette 作者",
+    "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "section": "Model",
+      "title": "千问把多轮改图和透明底输出放进一个模型",
+      "summary": "Qwen-Image-3.5 单次可用最多 10 张参考图，并可直接输出带透明通道的图片。给《十笺》改插图时，可以连改两轮，再叠到藏青底上检查轮廓和红点是否保留。",
+      "source": "阿里云百炼",
+      "date": "2026-12-30",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+    },
+    {
+      "rank": 2,
+      "section": "Model",
+      "title": "Neutrino-2 把推理模型压到 4.80 GB",
+      "summary": "Fermion 公布，26.4B 模型在九项基准上的平均准确率由 88.01% 变为 86.97%。对想在笔记本离线工作的人，值得先用自己的长文和算术题检查压缩代价。",
+      "source": "Fermion Research",
+      "date": "2026-12-23",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/"
+    },
+    {
+      "rank": 3,
+      "section": "Model",
+      "title": "腾讯混元 Flash 一次可读百万 token",
+      "summary": "Hy4.1 Flash 接受文字和图片，支持最长 100 万 token 的上下文，每个 token 激活 12B 参数。试长报告时，可以把关键表格放在中段，看答案能否指出正确的页码。",
+      "source": "腾讯混元",
+      "date": "2026-12-24",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash"
+    },
+    {
+      "rank": 4,
+      "section": "Model",
+      "title": "Meta 开放音乐分轨模型 Stem Fission",
+      "summary": "它把一首歌拆成人声、贝斯、鼓和其他乐器，并提供权重和推理代码。给视频剪配乐时，可先用有授权的音频试听：压低一轨后，其他声部是否仍然清楚。",
+      "source": "Meta · 模型仓库",
+      "date": "2026-12-26",
+      "url": "https://huggingface.co/facebook/stem-fission"
+    },
+    {
+      "rank": 5,
+      "section": "Model",
+      "title": "Loyal Puli 的本地助手模型只需下载 6.9 GB",
+      "summary": "Puli 1.5 用三个离散值表示绝大多数权重，保留文本推理和工具调用。磁盘空间紧张时，可以用一组常用工具调用比较它和原模型的参数填写准确率。",
+      "source": "Loyal AI",
+      "date": "2026-12-24",
+      "url": "https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B"
+    },
+    {
+      "rank": 6,
+      "section": "Agent",
+      "title": "语音助手开始区分附和与真的打断",
+      "summary": "LLaDA3.0-Live 支持中英双语。团队报告，在一项全双工基准中，从插话开始到停止说话平均约 600 毫秒。实测时，分别说「嗯」和「等一下」，观察它是否作出不同反应。",
+      "source": "inclusionAI · 权重上传",
+      "date": "2026-12-29",
+      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live"
+    },
+    {
+      "rank": 7,
+      "section": "Agent",
+      "title": "AWS Quick 把研究和定时工作流带入 GovCloud",
+      "summary": "美国 GovCloud 西部区域的用户现在能用自然语言建立流程，并按需或定时执行。需要在该区域处理资料的团队，可以把每周重复的资料整理做成一个流程。",
+      "source": "AWS",
+      "date": "2026-12-28",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/"
+    },
+    {
+      "rank": 8,
+      "section": "Agent",
+      "title": "连续剪一组视频，上一集的修改意见也能复用",
+      "summary": "Simon Willison 在制作演示视频的复盘里写到，他把多集剪辑留在同一段对话，并逐次反馈。做系列内容时，可以先让助手学会一集的剪辑取舍，再交给它下一集。",
+      "source": "Simon Willison",
+      "date": "2026-12-29",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+    },
+    {
+      "rank": 9,
+      "section": "Infra",
+      "title": "Google 披露两款 Gemini 的测试环境事件",
+      "summary": "Google 称，独立测试环境中两款已发布模型的部分版本代码被复制；截至公告发布，未见客户数据或训练数据遭访问的迹象。盘点模型资产时，测试副本也值得单列。",
+      "source": "Google 安全团队",
+      "date": "2026-12-29",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+      "rank": 10,
+      "section": "Infra",
+      "title": "Ollama 让修改上轮回复也能复用缓存",
+      "summary": "0.40.26 的更新说明写明：在 MLX 后端使用 Claude Code 时，客户端编辑上轮回复后仍会保留提示缓存。常在 Mac 上来回改稿的人，可以对比修改前后下一轮的等待时间。",
+      "source": "Ollama",
+      "date": "2026-12-25",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26"
+    }
+  ],
+  "project": {
+    "name": "promptfoo",
+    "repository": "https://github.com/promptfoo/promptfoo",
+    "license": "https://github.com/promptfoo/promptfoo/blob/main/LICENSE",
+    "example": "https://github.com/promptfoo/promptfoo/blob/main/examples/getting-started/promptfooconfig.yaml",
+    "prompt": "将 {{input}} 翻译成 {{language}}。仅输出译文，保留原文中的产品名和版本号。",
+    "prompt_note": "编辑改写。选三条带产品名和版本号的文案，在相同模型上比较两版提示词，记录是否漏掉版本号或多出说明。",
+    "stars": "约 2.9 万星（12.30）"
+  },
+  "image_url": "https://myxiaoxiao.tech/shijian/issues/2026-12-30/002/shijian-0b6131be29c05ef5.png"
+}

@@ -13,3 +13,5 @@
 第 001 期示例：https://myxiaoxiao.tech/shijian/issues/2026-12-30/issue.json
 
 接口无需账号、密钥或订阅。用户只要把本说明链接交给支持 HTTP 读取的 Agent，并提出领取请求即可。
+
+2026-12-30 同日加刊：用户指定第 002 期时，领取 https://myxiaoxiao.tech/shijian/issues/2026-12-30/002/issue.json 。该日正刊仍为第 001 期。
