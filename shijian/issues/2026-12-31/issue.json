@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-31",
+  "issue": "003",
+  "title": "知晓AI日报第003期 ｜ 2026.12.31",
+  "quote": {
+    "text": "我们为自己的应用训练了它，但任何人都可以在自己的项目中免费使用它。",
+    "author": "Pavel Durov",
+    "role": "Telegram 创始人",
+    "url": "https://t.me/durov/585"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "section": "Model",
+      "title": "千问语音转写可以边听边标发言人",
+      "summary": "百炼上线 Qwen-Audio-4-ASR-Streaming，可在转写时返回说话人标识。会议助手能据此整理「谁提议、谁答应」。先拿一段两人抢话的录音，检查承诺有没有被记到错误的人名下。",
+      "source": "阿里云百炼",
+      "date": "2026-12-30",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+    },
+    {
+      "rank": 2,
+      "section": "Model",
+      "title": "电信星辰公开面向编程的 Xing4.1-Flash",
+      "summary": "团队披露模型采用 8,192 张昇腾 910C 与 MindSpore 训练，总参数 285B，每个 token 激活 17B。选型时可以用一次跨文件修改，测它能否在长上下文里找对调用方。",
+      "source": "XingChen-AGI",
+      "date": "2026-12-30",
+      "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash"
+    },
+    {
+      "rank": 3,
+      "section": "Model",
+      "title": "Telegram 为离线语音识别换了许可证",
+      "summary": "TinyASR 的模型仓库于 29 日更新为 Apache 2.0。量化语言包压缩后每个约 30–38 MiB，可在设备本地转写。做访谈工具的团队可以在目标手机上实测断网识别。",
+      "source": "Telegram · 模型与许可",
+      "date": "2026-12-29",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+    },
+    {
+      "rank": 4,
+      "section": "Agent",
+      "title": "Dify 工作流可交给编程助手搭建和测试",
+      "summary": "1.21.1 支持从 Claude Code 或 Codex 构建、测试应用，也能为连接进来的 MCP Agent 指定访问范围。团队可以拿一份现成工作流，先让助手改一个节点，再对照原结果。",
+      "source": "Dify",
+      "date": "2026-12-25",
+      "url": "https://github.com/langgenius/dify/releases/tag/1.21.1"
+    },
+    {
+      "rank": 5,
+      "section": "Agent",
+      "title": "OpenCode 更新原生终端客户端预览版",
+      "summary": "Rust 客户端与原终端界面共用服务端，preview.11 改进了连接选择和设备登录。团队已在 Linux x64 上运行，其他平台的交互覆盖不同；跨平台团队可先用小项目试装。",
+      "source": "OpenCode · 北京时间",
+      "date": "2026-12-31",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.11"
+    },
+    {
+      "rank": 6,
+      "section": "Agent",
+      "title": "Gemini CLI 把目录信任带进沙箱配置",
+      "summary": "新 nightly 让项目沙箱文件遵循所在目录的信任状态，并修正初始 IDE 信任状态的同步。经常在多个仓库间切换的人，可以对照检查新项目和已信任项目的启动提示。",
+      "source": "Gemini CLI · 夜间版",
+      "date": "2026-12-31",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb"
+    },
+    {
+      "rank": 7,
+      "section": "Infra",
+      "title": "Hugging Face 支持在服务端复制模型文件",
+      "summary": "huggingface_hub 2.9.0 支持将文件从 bucket 复制进仓库。对先暂存、再发布权重的团队，这能省掉下载回本地又上传的步骤；发布前仍要核对目标文件清单。",
+      "source": "Hugging Face",
+      "date": "2026-12-30",
+      "url": "https://github.com/huggingface/huggingface_hub/releases/tag/v2.9.0"
+    },
+    {
+      "rank": 8,
+      "section": "Infra",
+      "title": "Diffusers 可以从命令行把流水线开成服务",
+      "summary": "0.44.0 新增通过 HTTP 提供流水线的命令行入口，也支持跨 GPU 拆分权重和长序列。做内部图像工具时，可先用一条管线测试并发和显存，再决定服务规模。",
+      "source": "Hugging Face Diffusers",
+      "date": "2026-12-29",
+      "url": "https://github.com/huggingface/diffusers/releases/tag/v0.44.0"
+    },
+    {
+      "rank": 9,
+      "section": "Infra",
+      "title": "LiteLLM 修正并行工具结果的返回顺序",
+      "summary": "1.116.0 对接 Gemini 时，会按原调用顺序发送并行工具的结果，也修正了流式工具名被拆开时的拼接。已有网关的团队可用两次耗时不同的查询做回归测试。",
+      "source": "LiteLLM · 北京时间",
+      "date": "2026-12-31",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.116.0"
+    },
+    {
+      "rank": 10,
+      "section": "Infra",
+      "title": "本地推理服务修正流式消息块的收尾",
+      "summary": "llama.cpp 的 b13843 修复了兼容 Anthropic 消息格式时的内容块生命周期，并补充末段延迟发出的测试。若界面偶尔缺最后一段，值得用同一条请求对比升级前后的完整输出。",
+      "source": "llama.cpp · 北京时间",
+      "date": "2026-12-31",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13843"
+    }
+  ],
+  "project": {
+    "name": "Guidance",
+    "repository": "https://github.com/guidance-ai/guidance",
+    "example": "https://github.com/guidance-ai/guidance/blob/main/README.md",
+    "license": "https://github.com/guidance-ai/guidance/blob/main/LICENSE.md",
+    "prompt": "把下面这条 AI 新闻按主要影响归入 Model、Agent 或 Infra。只返回其中一个标签。新闻：〔粘贴标题与摘要〕",
+    "prompt_note": "编辑改写。纯提示词可直接复制；在 Guidance 支持的后端中，用 select 将输出限定为三个候选值。用十条已标注新闻分别核对格式合规数和分类正确数。",
+    "stars": "约 2.2 万星（12.31 核对）"
+  },
+  "image_url": "https://myxiaoxiao.tech/shijian/issues/2026-12-31/shijian-6a4a08c657c0121c.png"
+}
