@@ -1,0 +1,113 @@
+{
+  "date": "2027-01-01",
+  "issue": "004",
+  "title": "知晓AI日报第004期 ｜ 2027.01.01",
+  "quote": {
+    "text": "岁末，看到一家做专有模型的实验室和一家开放权重的实验室都披露了一些训练算力信息，令人耳目一新。",
+    "author": "Simon Willison",
+    "role": "Datasette 作者",
+    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "section": "Model",
+      "title": "Grok 5 开放内测申请，API 暂按半价计费",
+      "summary": "每百万输入、输出 token 的标准价分别为 2、6 美元，内测期间减半。今天把它放在头条，因为做编程助手的团队已有两套价格可算账。获邀后拿一个真实工单跑到验收，把重试也计入，再按标准价重算每单成本。",
+      "source": "Grok 官方公告",
+      "date": "2026-12-31",
+      "url": "https://spacexsi.com/news/grok-5"
+    },
+    {
+      "rank": 2,
+      "section": "Model",
+      "title": "River AI 放出万亿参数基础模型的权重",
+      "summary": "River-1-Base 共 2.66 万亿参数，每个 token 激活约 528 亿，原生上下文为 100 万 token。这是预训练底座；准备做领域后训练的团队，可以先按完整权重估算存储，再评估每次推理的开销。",
+      "source": "River AI 模型卡",
+      "date": "2026-12-31",
+      "url": "https://huggingface.co/riverai-org/River-1-Base"
+    },
+    {
+      "rank": 3,
+      "section": "Model",
+      "title": "蚂蚁让同一模型并行起草、自己校验",
+      "summary": "LLaDA3.0-Air 预览版在团队测试中，相对自身常规自回归模式，通用任务端到端加速 3.27 倍，视觉语言任务为 2.58 倍。做图文抽取时，可拿同一批票据同时比字段准确率和整批耗时。",
+      "source": "inclusionAI 模型卡",
+      "date": "2026-12-30",
+      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"
+    },
+    {
+      "rank": 4,
+      "section": "Infra",
+      "title": "llama.cpp 把提示词缓存存到磁盘",
+      "summary": "v1.3.0 的服务器支持持久化提示词缓存。每天拿同一本手册做问答的团队，可以在重启前后各问一次，对照首个 token 的等待时间，判断保留缓存值不值得占用磁盘。",
+      "source": "llama.cpp 发布说明",
+      "date": "2026-12-31",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0"
+    },
+    {
+      "rank": 5,
+      "section": "Infra",
+      "title": "AWS Bedrock 接入 Kimi K3.2 Flash",
+      "summary": "该模型通过跨区域推理提供服务，支持显式提示词缓存。若每轮客服对话都附上同一份退换货手册，可以把手册设为固定前缀，再用账单对比缓存命中前后的输入费用。",
+      "source": "AWS 上线公告",
+      "date": "2026-12-30",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/"
+    },
+    {
+      "rank": 6,
+      "section": "Infra",
+      "title": "Unsloth 把 12 GB 显卡上的 Qwen4 上下文扩至 131K",
+      "summary": "Studio 测试版把这档 NVIDIA 显卡的上下文上限从 32K 提至 131K；团队测得提示词读取最高提速 1.45 倍。想在本机读整份标书，可以先核对末页条款的回答，再单独记录首字等待时间。",
+      "source": "Unsloth 发布说明",
+      "date": "2026-12-31",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.945-beta"
+    },
+    {
+      "rank": 7,
+      "section": "Infra",
+      "title": "OpenAI 的 Python SDK 可自动翻页列出模型",
+      "summary": "3.77.0 为模型列表加入游标分页和自动迭代。维护模型选择器的人值得留意：如果程序只读第一页，用户可能看不到账号已有权限的模型。把每页数量调小，就能检验列表是否取全。",
+      "source": "OpenAI Python SDK",
+      "date": "2026-12-29",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.77.0"
+    },
+    {
+      "rank": 8,
+      "section": "Agent",
+      "title": "CrewAI 修复多步对话中工具结果的衔接",
+      "summary": "1.15.56 修复了按计划执行的对话轮次，让它能保留本轮工具返回值，也能使用之前的结果。做售后助手时，可用「先查订单，再查物流」验收，看看第二步能否直接沿用第一步的订单号。",
+      "source": "CrewAI 发布说明",
+      "date": "2026-12-27",
+      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.56"
+    },
+    {
+      "rank": 9,
+      "section": "Agent",
+      "title": "LangGraph 支持清理使用增量通道的会话",
+      "summary": "PostgreSQL 检查点组件 3.3.1 支持对使用 DeltaChannel 的线程做历史清理。长期保存助手会话的团队，可以选一条已归档会话试跑，核对哪些检查点留下、保留的状态还能否读回。",
+      "source": "LangGraph 发布说明",
+      "date": "2026-12-29",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1"
+    },
+    {
+      "rank": 10,
+      "section": "Agent",
+      "title": "MCP Inspector 把键盘焦点交还给操作者",
+      "summary": "2.21.0 调整了内嵌应用的焦点规则：在检查器的控件或对话框中，只有主动按 Tab 进入应用或点击它，输入才转过去。用键盘调试 MCP 应用的人，可以更清楚地判断下一行字会输到哪里。",
+      "source": "MCP Inspector 发布说明",
+      "date": "2026-12-26",
+      "url": "https://github.com/modelcontextprotocol/inspector/releases/tag/2.21.0"
+    }
+  ],
+  "project": {
+    "name": "DSPy",
+    "repository": "https://github.com/stanfordnlp/dspy",
+    "example": "https://github.com/stanfordnlp/dspy/blob/main/docs/docs/learn/programming/signatures.md",
+    "license": "MIT",
+    "prompt": "输入是会议逐字稿。请逐项输出「已承诺的行动｜负责人｜截止日｜原话证据」。只收录有人明确答应的事；负责人或日期缺失就写「未提及」。逐字稿如下：〔粘贴〕",
+    "prompt_note": "编辑改写自 DSPy 的 Signature 示例。把同一份纪要分别交给「总结会议」和这段提示，数一数两份结果里需要追问或更正的负责人、日期。这是验证方法，尚未实测。",
+    "stars": 39888
+  },
+  "image_url": "https://myxiaoxiao.tech/shijian/issues/2027-01-01/shijian-f847635511e19070.png"
+}
