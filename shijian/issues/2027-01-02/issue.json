@@ -1,0 +1,116 @@
+{
+  "date": "2027-01-02",
+  "issue": "005",
+  "title": "知晓AI日报第005期 ｜ 2027.01.02",
+  "quote": {
+    "author": "Simon Willison",
+    "role": "Datasette 作者",
+    "text": "开发软件的一部分，就是把自己做出来的东西讲清楚。",
+    "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "section": "Model",
+      "title": "Arcee 发布 Neo 基础模型，让同一组层多算两遍",
+      "summary": "Neo-Flash-Base 有 4260 亿参数。中间 24 层共享权重、连续运行三次，把 48 层网络的有效深度增至 96 层。今天排第一，因为估算部署成本时，权重占用和实际计算量要分开算。做选型可先测相同输入下的每秒输出量；当前发布的是预训练底座。",
+      "source": "Arcee AI 模型卡",
+      "date": "2027-01-01",
+      "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base"
+    },
+    {
+      "rank": 2,
+      "section": "Model",
+      "title": "Agnes 同日发布 Flash 和 Pro，选型先看许可",
+      "summary": "两款模型均支持图像、视频和约百万 token 上下文。Flash 标为 Apache 2.0，Pro 附单独许可。想把长视频问答嵌入产品的团队，可以共用一套素材测效果，但上线前要分别核对所用版本的条款。",
+      "source": "Agnes AI 模型卡",
+      "date": "2026-12-31",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+      "additional_urls": [
+        "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro"
+      ]
+    },
+    {
+      "rank": 3,
+      "section": "Model",
+      "title": "字节跳动公开 DreamLite2 四步改图权重",
+      "summary": "Mobile 版用四步去噪完成生图、单图编辑或多张参考图组合。适合先拿同一张商品图测试改色后能否保住商标和纹理。权重采用 CC BY-NC 4.0，商用上线需要另行取得许可。",
+      "source": "ByteDance 模型卡",
+      "date": "2026-12-30",
+      "url": "https://huggingface.co/ByteDance/DreamLite2"
+    },
+    {
+      "rank": 4,
+      "section": "Model",
+      "title": "mili-tts 开放中英语音底座，可单独训练音色",
+      "summary": "v0.3.3 补齐训练检查点，音色适配文件约 126 KiB。做离线朗读的人，可以用获授权的录音训练一个新音色，再用同一段中英混读材料试听；更换音色只需替换小文件。",
+      "source": "mili-tts 版本记录",
+      "date": "2027-01-01",
+      "url": "https://huggingface.co/kevinzhow/mili-tts/tree/v0.3.3"
+    },
+    {
+      "rank": 5,
+      "section": "Model",
+      "title": "Sperid Labs 让几张照片变成可走动的场景",
+      "summary": "Mundus Dev 可输入一至四张照片。团队在 24 GB RTX 4090 上测得，固定视点预览约一分钟，可走动版本需 11 至 15 分钟。做空间原型时，可以先看预览构图，再决定哪一版值得生成完整场景。",
+      "source": "Sperid Labs 模型卡",
+      "date": "2026-12-29",
+      "url": "https://huggingface.co/speridlabs/mundus-dev"
+    },
+    {
+      "rank": 6,
+      "section": "Infra",
+      "title": "Hugging Face 降低多轮 Agent 训练的注意力开销",
+      "summary": "TRL 1.21 改了共享前缀的读取方式。团队用 B300 测试一条 16K token、127 轮的轨迹，注意力前向加反向用时从 48.8 降至 25.3 毫秒。训练多轮助手值得复测这一段；只有共同开头、后续不再分叉的样本没有同样收益。",
+      "source": "TRL 发布说明",
+      "date": "2026-12-29",
+      "url": "https://github.com/huggingface/trl/releases/tag/v1.21.0"
+    },
+    {
+      "rank": 7,
+      "section": "Infra",
+      "title": "Langfuse 把用量和费用拆到每一轮对话",
+      "summary": "4.108.0 在会话的轮次分隔处展示 token 数和费用。若某次普通客服问答花费异常，维护者可以先找到突然变贵的那一轮，再检查是不是重复带入了整份知识库。",
+      "source": "Langfuse 发布说明",
+      "date": "2026-12-31",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.108.0"
+    },
+    {
+      "rank": 8,
+      "section": "Agent",
+      "title": "LangChain 修正多轮助手重复累加历史记录",
+      "summary": "JavaScript 版修复了带中间件的 createAgent 重复处理已保存状态的问题。官方例子里，每轮只加一项，四轮后却有十五项。做待办或审批助手的团队升级后，可连跑四轮，核对清单是否恰有四项。",
+      "source": "LangChain JS 发布说明",
+      "date": "2026-12-29",
+      "url": "https://github.com/langchain-ai/langchainjs/releases/tag/langchain%401.6.16"
+    },
+    {
+      "rank": 9,
+      "section": "Agent",
+      "title": "OpenCode 的终端预览版能区分图像、视频和文本任务",
+      "summary": "原生客户端 preview.12 为生成图像、视频、文本以及分类调用增加专门的显示方式。终端里调试多模态工作流时，可以沿调用顺序辨认是哪一步在生成素材。该变化已进入预览版。",
+      "source": "OpenCode 发布说明",
+      "date": "2027-01-01",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.12"
+    },
+    {
+      "rank": 10,
+      "section": "Agent",
+      "title": "Graphiti 要求助手读写记忆时指明分组",
+      "summary": "MCP Server 2.0 把分组移到每次工具调用里。给多个项目共用一个记忆库的人尤其值得留意：升级时，记忆写入和检索都要带上对应分组。可用两个同名客户分属不同项目的例子验收。",
+      "source": "Graphiti 发布说明",
+      "date": "2026-12-27",
+      "url": "https://github.com/getzep/graphiti/releases/tag/mcp-v2.0.0"
+    }
+  ],
+  "project": {
+    "name": "OpenAI Cookbook",
+    "repository": "https://github.com/openai/openai-cookbook",
+    "example": "https://github.com/openai/openai-cookbook/blob/main/examples/codex/prompting/README.md",
+    "license": "MIT",
+    "stars": 78924,
+    "prompt": "在编辑弹窗的「保存」右侧加一个「取消」按钮，沿用现有次要按钮样式。点击后关闭弹窗并丢弃本次草稿。请分别验证：点取消后原值不变；重新打开后仍能正常保存。",
+    "prompt_note": "编辑改写自 Cookbook 的取消按钮示例，适用于能访问该项目的编程助手。用同一界面分别试「加个取消按钮」和本提示，比较按钮位置、退出行为和保存功能三项中有几项需要返工。效果待实测。"
+  },
+  "image_url": "https://myxiaoxiao.tech/shijian/issues/2027-01-02/shijian-b3879a81c0f859a9.png"
+}
